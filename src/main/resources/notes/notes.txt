@@ -1,0 +1,21 @@
+Maven lifecycles (phases):
+
+When you run any of the maven goals - all goals prior to the goal you are running are gonna be executed
+In order to execute a phase, each preceding phases must pass
+1. clean - is going to clean the target folder which contains all  the previously built code
+2. validate - checks if all the required info is there
+3. compile - compile all  the java files into bytecode
+
+Target folder contains all the compiled code
+4. test - run unit tests
+5. package - packages your projects into a desired executable file. In java we have .jar, .war and edit into into target folder
+.JAR files are used for creating library projects and backend java apps.
+.WAR files are used to create java web apps
+
+how to skip tests?
+mvn (phase) -DskipTestsm
+
+6. install - pushes the jar file from the target folder to .m2 local repo.
+7. deploy - this phase deploys the final package to a remote repository, making it available to other dev
+8. verify - runs tests against the packaged code(component tests).
+//component tests - it is usually not a common practice to write component tests in dev source code

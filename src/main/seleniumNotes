@@ -1,0 +1,148 @@
+
+  SELENIUM
+  Say the following when asked why use Selenium...
+
+  Advantages:
+
+  1. Works with numerous programming languages
+
+  2. Open-source (not proprietary/closed-source meaning free to use)
+
+  3. Platform independent? (works on different OS. Configurations?)
+
+  4. Huge community of Selenium users to learn and ask questions
+
+  5. Cross-browser testing (can work on numerous browsers:
+  Chrome, Safari, Firefox, Internet Explorer, Edge)
+
+  6. Selenium supports parallel run/Selenium Grid (The test can be run simultaneously across different browsers)
+  (2000 test case * 1)
+  or
+  (500 test case * 4)
+  (A part of what needs to be set up when creating the Framework form Scratch)
+
+  Disadvantages:
+
+  1.Limited only to web browser testing...no desktop and mobile
+
+  2. Not good for visual testing...(so are most other testing tools like Playwright/Cypress)
+  Like changing color, font, placement...
+
+  3. Cannot handle: CAPTCHA, barcodes, audio and video
+
+  4. No support by the creators/teams of Selenium (because Selenium is open-source/free)
+
+  5. Hard to maintain if there are changes in UI (when there is changes in when using .findElement(By.xpath/By.id/etc,
+  when locating the WebElement)
+
+  -------------------------------------------------------------------
+
+  Interview questions...
+  What issues you faced most when automating?
+  -> Synchronization...
+
+  -------------------------------------------------------------------
+
+  Selenium Suite Components:
+  1. Selenium IDE (Integrated Development Environment)
+  2. (Selenium Remote Control) (Deprecated)
+  3. Selenium WebDriver
+  4. Selenium Grid (used for parallel-execution when you have one controller(hub) which distributes
+  test cases between nodes which leads to reducing execution time
+
+  -------------------------------------------------------------------
+  (Spend little time on this for the interview...)
+
+  Selenium Architecture:
+  1. Write a script (in Java for example)
+  2. Sends the script to the driver
+  3. And then the driver sends the command to web browser
+
+  Architecture Components:
+  1. Selenium Client Library(Language Bindings) .click(), .sendKeys()...
+
+  2. JSON(JavaScript Object Notation) Wire Protocol (<- No need to remember)
+  -The script is converted into the JSON format and then it sends to the driver,
+  then driver to the browser, then it returns the result in the JSON format again
+
+  3. Driver (the bridge/interpreter of our command)
+
+  4. Browser
+
+  5. Selenium Grid (optional if you have parallel execution)
+
+  -------------------------------------------------------------------
+
+  LOCATORS (IMPORTANT!!!!!!!!!!!!)
+  1 .findElement(By.id()) //Good developers will have ids for most main functionalities
+  2 .findElement(By.xpath()) //.xpath() must be practiced a lot
+  (* the above 2 most commonly used *)
+  3 .findElement(By.name())
+  4 .findElement(By.className())
+  5 .findElement(By.tagName())
+  6 .findElement(By.linkText())           for @href=
+  7 .findElement(By.partialLinkText())    for @href=
+  8 .findElement(By.cssSelector())
+
+  Memorize all these different locators
+
+  -------------------------------------------------------------------
+
+  Methods
+  (webElementVariable).click()    //used to perform a click
+  (webElementVariable).sendKeys() //used to fill up textbox
+  (webElementVariable).getText()  //used to retrieve message displayed
+  (* the above 3 most commonly used *)
+  (webElementVariable).get()      //used to open a website
+  (webElementVariable).getAttribute()
+
+  (webElementVariable).isSelected()
+  (webElementVariable).isDisplayed()
+  (webElementVariable).isEnabled()
+
+  * make WebElement names intuitive to understand where colleagues
+  can understand in less than 1 second what elements do
+
+  -------------------------------------------------------------------
+
+  Pagination
+  Pagination is a feature that divides a large dataset or document into smaller,
+  discrete "pages" to make it easier to browse and manage.
+
+  Types of pagination:
+  1. Traditional (page 1, 2, 3, 4, 5...etc. You click on it.)
+
+  2. Expansion (buttons like: "click next," "load more," "see more," any "more..." You click on it.)
+
+  3. Infinite scrolling (loads more pages automatically
+  when you get to the most bottom for that given section.)
+
+  -------------------------------------------------------------------
+
+  Absolute path vs relative path
+  DOM dynamic representation of html
+
+  Absolute Path:
+  -Starts from the DOM tree
+  /(element)/(element)/(element)
+  -Starts from /html (also called a root tag)
+  -Long and verbose
+
+  Relative Path:
+  Starts from anywhere from the DOM tree
+  //(element)//(element)//(element)
+  -Short and concise
+
+  Access sibling elements:
+
+  //(element1)/preceding-sibling::(element)
+  //(element1)/following-sibling::(element)
+
+  To access between parent and child elements
+  / for direct child
+  // for indirect child
+  /.. parent
+
+
+
+   */

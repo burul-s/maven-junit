@@ -1,0 +1,13 @@
+<?xml version = "1.0" encoding = "UTF-8"?> <!-- this is xml declaration -->
+<!--this is a comment section -->
+<book category = "fiction" class = "biography">
+    <!--this is a comment section -->
+    <author nationality = "American">Walter Caisson</author>
+    <!--this is a comment section -->
+    <title>Leonardo Da Vinci</title>
+    <!--this is a comment section -->
+    <year type = "even">2014</year>
+    <color color = "blue">Hello WeDevX</color>
+</book>
+
+
